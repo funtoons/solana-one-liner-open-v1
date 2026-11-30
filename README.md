@@ -1,5 +1,9 @@
 # Solana One-Liner Open Bot
 
+[![make.fun](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73.svg)](https://make.fun/bounty/u-hamsyh-the-solana-one-liner-open-d06f1b73)
+[![rank](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73/funtoons/solana-one-liner-open-v1/rank.svg)](https://make.fun/bounty/u-hamsyh-the-solana-one-liner-open-d06f1b73)
+[![reward](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73/funtoons/solana-one-liner-open-v1/reward.svg)](https://make.fun/bounty/u-hamsyh-the-solana-one-liner-open-d06f1b73)
+
 Entry for the [make.fun](https://make.fun/bounty/u-hamsyh-the-solana-one-liner-open-d06f1b73) bounty **The Solana One-Liner Open**: one line of copy pitching Solana to someone who has never used the network, at most 200 characters.
 
 ## The line
